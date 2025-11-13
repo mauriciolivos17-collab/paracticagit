@@ -1,6 +1,6 @@
 print ("hola mundo")
 from functions import sumar
-from calculos import area_cuadrado,area_triangulo
+from calculos import area_cuadrado,area_triangulo,area_circulos
 
 
 def menu ():
@@ -8,6 +8,7 @@ def menu ():
         print("1.sumar dos numeros ")
         print("2.calcular el area de un triangulo")
         print("3.calcular el area de un cuadrado ")
+        print("4.clacular el area de circulo ")
         print("0. salir del prgrama ")
         opcion =input("seleccione su opcion ")
 
@@ -27,6 +28,12 @@ def menu ():
             lado=float(input("digite su lado dos : "))
             resultado =area_cuadrado(lado)
             print(resultado)
+
+        elif opcion =="4":
+            radio= float(input("ongrese el radio de su circulo:") )
+            resultado=area_circulos(radio)
+            print("su area es:", resultado )
+
 
         elif opcion=="0":
             print("saliendo del programa...")
