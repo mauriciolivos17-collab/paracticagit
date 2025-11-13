@@ -1,7 +1,7 @@
 print ("hola mundo")
 from functions import sumar
 from calculos import area_cuadrado,area_triangulo,area_circulos
-
+print("PRACTICA GIT 13/112025")
 
 def menu ():
     while True :
