@@ -1,4 +1,4 @@
-def sumar (a,b):#sumar dos numero a y b e importado en la carpeta main 
-   
-    return a+b
-    
+def sumar(a, b):
+    # Suma dos números a y b
+    return a + b
+
